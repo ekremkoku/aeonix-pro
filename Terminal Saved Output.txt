@@ -1,0 +1,47 @@
+Last login: Thu Jan 15 13:08:43 on ttys000
+ekremkoku@Ekrem-iMac aeronix pro % git init
+Initialized empty Git repository in /Users/ekremkoku/Desktop/aeronix pro/.git/
+ekremkoku@Ekrem-iMac aeronix pro % .gitignore
+zsh: command not found: .gitignore
+ekremkoku@Ekrem-iMac aeronix pro % echo "node_modules" > .gitignore
+echo ".env" >> .gitignore
+echo "dist" >> .gitignore
+ekremkoku@Ekrem-iMac aeronix pro % git add .
+git commit -m "Aeonix Pro Vercel Kurulumu"
+[main (root-commit) eb74919] Aeonix Pro Vercel Kurulumu
+ Committer: Ekrem Koku <ekremkoku@Ekrem-iMac.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 18 files changed, 3 insertions(+)
+ create mode 100644 .DS_Store
+ create mode 100644 .gitignore
+ create mode 100644 1.zip
+ create mode 100644 10.zip
+ create mode 100644 11.zip
+ create mode 100644 12.zip
+ create mode 100644 13.zip
+ create mode 100644 14.zip
+ create mode 100644 15.zip
+ create mode 100644 16.zip
+ create mode 100644 2.zip
+ create mode 100644 3.zip
+ create mode 100644 4.zip
+ create mode 100644 5.zip
+ create mode 100644 6.zip
+ create mode 100644 7.zip
+ create mode 100644 8.zip
+ create mode 100644 9.zip
+ekremkoku@Ekrem-iMac aeronix pro % git branch -M main
+git remote add origin https://github.com/ekremkoku/aeonix-pro.git
+git push -u origin main
+Username for 'https://github.com': 
